@@ -1,0 +1,19 @@
+ShadowProtocol/
+│
+├── index.html
+├── informatie.html
+├── media.html
+├── ontwikkelaars.html
+├── faq.html
+├── recensies.html
+│
+├── css/
+│   └── style.css
+│
+├── js/
+│   └── script.js
+│
+└── img/
+    ├── achtergrond.jpg
+    ├── game1.jpg
+    └── game2.jpg
